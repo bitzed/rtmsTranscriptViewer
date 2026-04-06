@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.*
+logs
+recordings
+*.log
+.git
+.gitignore
+.DS_Store
+.claude
+README.md
