@@ -31,6 +31,7 @@ const rtmsConfig = {
     transcript: {
       contentType: MEDIA_PARAMS.MEDIA_CONTENT_TYPE_TEXT,
       language: MEDIA_PARAMS.LANGUAGE_ID_JAPANESE,
+      // language: MEDIA_PARAMS.LANGUAGE_ID_HEBREW,
       // enable_lid: false で自動言語検出(LID)を無効化し、language(src_language) を強制する
       enableLid: false,
     }
